@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+## [2.6.7] - 2026-12-03
+
+- ESPHome 2026.11.2 (antes 2026.11.1) no CI, na publicação e no firmware pré-compilado (atualização automática diária; o build de todas as placas passou antes da publicação).
+- Versão do projeto 2.6.7 para o Device Builder detetar a atualização.
+
 ## [2.6.6] - 2026-11-25
 
 - ESPHome 2026.11.1 (antes 2026.11.0) no CI, na publicação e no firmware pré-compilado (atualização automática diária; o build de todas as placas passou antes da publicação).
